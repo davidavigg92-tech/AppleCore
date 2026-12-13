@@ -1,29 +1,11 @@
 <img width="3780" height="1890" alt="Design sem nome (4)" src="https://github.com/user-attachments/assets/89c760e5-fe26-47ea-a2cc-4c6d6d2d236a" />
-# AppleCore
+# Documentação AppleCore 1.0.0
 
-Site de apresentação do AppleCore em português, com navegação por abas e texto simples para visitantes.
+- [Manual do usuário (Markdown)](manual-do-usuario.md)
+- [Manual do usuário (Word)](manual-do-usuario.docx)
+- [Manual técnico (Markdown)](manual-tecnico.md)
+- [Manual técnico (Word)](manual-tecnico.docx)
+- [README do projeto](../README.md)
+- [Changelog](../CHANGELOG.md)
 
-## Abas do site
-
-- Início
-- Sobre
-- Recursos
-- Como começar
-- Baixar plugin
-- Links oficiais
-
-Os botões levam aos endereços informados:
-
-- Hangar: https://hangar.papermc.io/AppleCore
-- GitHub: https://github.com/davidavigg92-tech/AppleCore
-
-Os dois ícones enviados foram adicionados à aba Links com fundo removido (PNG transparente). Os ícones da interface usam **Material Symbols Rounded**, do Google Fonts Icons, auto-hospedado para manter a aparência mesmo sem conexão com a CDN. Fonte: https://fonts.google.com/icons. A licença está incluída em `THIRD-PARTY-NOTICES.txt`.
-
-## Abrir
-
-Abra `index.html` em um navegador ou inicie um servidor local na pasta do site:
-
-```bash
-python3 -m http.server 4173 --bind 0.0.0.0
-```
-
+Os manuais Word são versões editáveis dos arquivos Markdown. Para instruções simples, comece pelo Manual do usuário. Para configuração detalhada, API e limites do protótipo, consulte o Manual técnico.
